@@ -1,0 +1,377 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projet Chargeur Téléphone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Conception d’un chargeur de téléphone</h1>
+
+        <p>
+
+            Projet réalisé par Fernandes Arilton,
+            Atemezem Bryan,
+            James Ethan,
+            El Omari Selim
+
+        </p>
+
+        <p>
+
+            Encadré par Moncef Benkherrat
+
+        </p>
+
+    </header>
+
+    <nav>
+
+        <a href="#intro">Introduction</a>
+
+        <a href="#cdc">Cahier des charges</a>
+
+        <a href="#architecture">Architecture</a>
+
+        <a href="#theorie">Étude théorique</a>
+
+        <a href="#comparaison">Comparaison</a>
+
+        <a href="#simulation">Simulation</a>
+
+        <a href="#python">Python</a>
+
+        <a href="#spectrale">Analyse spectrale</a>
+
+        <a href="#pcb">PCB 3D</a>
+
+        <a href="#conclusion">Conclusion</a>
+
+    </nav>
+
+    <!-- INTRODUCTION -->
+
+    <section id="intro">
+
+        <h2>Introduction</h2>
+
+        <p>
+
+            Ce projet consiste à concevoir un chargeur de téléphone
+            utilisant un régulateur à découpage LM2596S-5.
+
+        </p>
+
+        <p>
+
+            L’objectif principal est de convertir une tension
+            alternative provenant du secteur en une tension
+            continue stable de 5V adaptée à la recharge
+            d’un téléphone portable.
+
+        </p>
+
+        <p>
+
+            Ce projet nous a permis d’étudier les alimentations
+            à découpage ainsi que l’importance du rendement
+            énergétique et de la dissipation thermique.
+
+        </p>
+
+        <img src="images/chargeur.jpg" class="image-projet">
+
+    </section>
+
+    <!-- CAHIER DES CHARGES -->
+
+    <section id="cdc">
+
+        <h2>Cahier des charges</h2>
+
+        <ul>
+
+            <li>Entrée : 230V AC</li>
+
+            <li>Sortie : 5V USB</li>
+
+            <li>Bon rendement énergétique</li>
+
+            <li>Faible dissipation thermique</li>
+
+            <li>Chargeur stable et sécurisé</li>
+
+        </ul>
+
+    </section>
+
+    <!-- ARCHITECTURE -->
+
+    <section id="architecture">
+
+        <h2>Architecture globale du système</h2>
+
+        <p>
+
+            Le système est composé d’un transformateur,
+            d’un pont de diodes, d’un condensateur de filtrage,
+            d’un convertisseur Buck LM2596S-5 et d’une sortie USB.
+
+        </p>
+
+        <img src="images/architecture.png" class="image-projet">
+
+    </section>
+
+    <!-- ETUDE THEORIQUE -->
+
+    <section id="theorie">
+
+        <h2>Étude théorique</h2>
+
+        <p>
+
+            Dans cette partie, nous avons étudié deux types
+            de régulation :
+
+        </p>
+
+        <ul>
+
+            <li>une régulation linéaire utilisant le LM7805 ;</li>
+
+            <li>une régulation à découpage utilisant le LM2596S-5.</li>
+
+        </ul>
+
+        <p>
+
+            Après analyse du rendement et de la dissipation thermique,
+            nous avons constaté que la régulation à découpage
+            était beaucoup plus performante.
+
+        </p>
+
+    </section>
+
+    <!-- COMPARAISON -->
+
+    <section id="comparaison">
+
+        <h2>Étude comparative des deux solutions</h2>
+
+        <p>
+
+            Le LM7805 présente un faible rendement
+            ainsi qu’une forte dissipation thermique.
+
+        </p>
+
+        <p>
+
+            Le LM2596S-5 offre un meilleur rendement énergétique
+            et réduit fortement les pertes thermiques grâce
+            à la technologie de découpage.
+
+        </p>
+
+        <img src="images/comparaison.png" class="image-projet">
+
+    </section>
+
+    <!-- SIMULATION -->
+
+    <section id="simulation">
+
+        <h2>Simulation sous Proteus et KiCad</h2>
+
+        <p>
+
+            Les simulations réalisées sous Proteus et KiCad
+            ont permis de valider le fonctionnement du chargeur.
+
+        </p>
+
+        <p>
+
+            Nous avons rencontré plusieurs difficultés
+            concernant les simulations du LM2596
+            ainsi que l’exploitation des résultats.
+
+        </p>
+
+        <img src="images/proteus.png" class="image-projet">
+
+        <img src="images/kicad.png" class="image-projet">
+
+    </section>
+
+    <!-- PYTHON -->
+
+    <section id="python">
+
+        <h2>Exploitation des données avec Python</h2>
+
+        <p>
+
+            Python et la bibliothèque Matplotlib
+            ont été utilisés afin de tracer les différentes
+            courbes électriques du projet.
+
+        </p>
+
+        <p>
+
+            Cette solution nous a permis d’obtenir
+            une meilleure visualisation des signaux électriques.
+
+        </p>
+
+        <img src="images/ac.png" class="image-projet">
+
+        <img src="images/redresse.png" class="image-projet">
+
+        <img src="images/filtre.png" class="image-projet">
+
+        <img src="images/sortie5v.png" class="image-projet">
+
+    </section>
+
+    <!-- ANALYSE SPECTRALE -->
+
+    <section id="spectrale">
+
+        <h2>Analyse spectrale</h2>
+
+        <p>
+
+            Une analyse spectrale a été réalisée
+            afin d’étudier les fréquences présentes
+            dans les signaux du chargeur.
+
+        </p>
+
+        <p>
+
+            Le signal alternatif possède une fréquence de 50Hz
+            tandis que le redressement double alternance
+            produit une fréquence de 100Hz.
+
+        </p>
+
+        <img src="images/spectrale.png" class="image-projet">
+
+        <img src="images/bode.png" class="image-projet">
+
+    </section>
+
+    <!-- PCB 3D -->
+
+    <section id="pcb">
+
+        <h2>Conception du PCB sous KiCad</h2>
+
+        <p>
+
+            Le PCB du chargeur a été conçu sous KiCad
+            avec une attention particulière portée
+            au placement des composants,
+            au routage des pistes
+            et à la dissipation thermique.
+
+        </p>
+
+        <div class="sketchfab-embed-wrapper">
+
+            <iframe 
+            title="pcb"
+            frameborder="0"
+            allowfullscreen
+            mozallowfullscreen="true"
+            webkitallowfullscreen="true"
+
+            allow="autoplay; fullscreen; xr-spatial-tracking"
+
+            xr-spatial-tracking
+            execution-while-out-of-viewport
+            execution-while-not-rendered
+            web-share
+
+            width="100%"
+            height="600"
+
+            src="https://sketchfab.com/models/da66a2e9c78e44dbb5634c148bd307e2/embed">
+
+            </iframe>
+
+        </div>
+
+    </section>
+
+    <!-- CONCLUSION -->
+
+    <section id="conclusion">
+
+        <h2>Conclusion</h2>
+
+        <p>
+
+            Ce projet nous a permis de comprendre
+            le fonctionnement des alimentations à découpage
+            ainsi que l’importance du rendement énergétique.
+
+        </p>
+
+        <p>
+
+            Le LM2596S-5 représente une solution beaucoup
+            plus performante qu’une régulation linéaire classique.
+
+        </p>
+
+        <p>
+
+            Ce projet nous a également permis
+            de développer nos compétences
+            en électronique de puissance,
+            simulation et conception PCB.
+
+        </p>
+
+        <p>
+
+            Vous pouvez télécharger le rapport complet
+            du projet grâce au bouton ci-dessous.
+
+        </p>
+
+        <a href="rapport.pdf" download class="btn-download">
+
+            Télécharger le rapport PDF
+
+        </a>
+
+    </section>
+
+    <!-- BOUTON TOP -->
+
+    <button id="topBtn">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
